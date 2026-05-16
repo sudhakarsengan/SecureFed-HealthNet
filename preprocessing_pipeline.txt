@@ -1,0 +1,7 @@
+Preprocessing Pipeline
+
+1. Missing value imputation
+2. Normalization
+3. Sliding window generation
+4. Temporal sequence construction
+5. Federated client partitioning

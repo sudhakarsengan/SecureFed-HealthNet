@@ -1,0 +1,6 @@
+Model,Accuracy,AUC
+CNN,92.4,0.931
+LSTM,93.1,0.942
+CNN-LSTM,97.83,0.981
+Without DP,95.2,0.961
+Without Quantization,96.1,0.969

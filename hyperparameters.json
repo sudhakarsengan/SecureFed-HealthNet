@@ -1,0 +1,12 @@
+{
+    "num_clients": 25,
+    "batch_size": 32,
+    "local_epochs": 5,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "aggregation": "FedAvg with adaptive weighting",
+    "differential_privacy": true,
+    "quantization": true,
+    "gradient_sparsification": true,
+    "seed": 42
+}

@@ -1,0 +1,6 @@
+Trained Model Information
+
+Architecture: CNN-LSTM
+Framework: PyTorch
+Federated Clients: 25
+Privacy: Differential Privacy Enabled
